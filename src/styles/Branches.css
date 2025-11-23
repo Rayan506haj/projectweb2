@@ -1,0 +1,27 @@
+.branch {
+  display: flex;              
+  flex-wrap: wrap;            
+  justify-content: center;   
+  gap: 20px;                 
+  padding: 20px;
+ 
+}
+
+.menuItem {
+  width: 250px;               
+  text-align: center;         
+  border: 1px solid #ccc;     
+  border-radius: 8px;         
+  padding: 10px;
+  background-color: #f9f9f9;
+  color: rgb(54, 88, 88);  
+  font-size: small;
+}
+
+
+.menuItem img {
+  width: 100%;                
+  height: auto;               
+  border-radius: 6px;         
+}
+
